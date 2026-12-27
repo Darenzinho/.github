@@ -20,7 +20,7 @@
     <strong> Instagram</strong>
   </a>
   &nbsp;&nbsp;
-  <a href="https://www.tiktok.com/@reachbrasil">
+  <a href="https://www.tiktok.com/@reacherbrasil">
     <img src="./assets/icon-tiktok.svg" width="18" height="18" alt="TikTok" />
     <strong> TikTok</strong>
   </a>
@@ -100,7 +100,7 @@ Neste espaço, compartilhamos projetos, soluções e iniciativas desenvolvidas p
   <img src="./assets/icon-instagram.svg" width="22" height="22" alt="Instagram" />
 </a>
 &nbsp;&nbsp;
-<a href="https://www.tiktok.com/@reachbrasil">
+<a href="https://www.tiktok.com/@reacherbrasil">
   <img src="./assets/icon-tiktok.svg" width="22" height="22" alt="TikTok" />
 </a>
 &nbsp;&nbsp;
@@ -112,7 +112,7 @@ Neste espaço, compartilhamos projetos, soluções e iniciativas desenvolvidas p
 
 **[darenzinho.com.br](https://darenzinho.com.br)**
 
-[Instagram](https://instagram.com/darenzinhoapp) · [TikTok](https://www.tiktok.com/@reachbrasil) · [suporte@darenzinho.com.br](mailto:suporte@darenzinho.com.br)
+[Instagram](https://instagram.com/darenzinhoapp) · [TikTok](https://www.tiktok.com/@reacherbrasil) · [suporte@darenzinho.com.br](mailto:suporte@darenzinho.com.br)
 
 <br />
 
