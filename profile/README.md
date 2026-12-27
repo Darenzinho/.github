@@ -50,14 +50,14 @@ Mais do que desenvolver soluções, buscamos criar produtos digitais com identid
     <td width="50%" valign="top">
       <img src="./assets/icon-play.svg" width="28" height="28" alt="" />
       <br />
-      **Entretenimento**
+      Entretenimento
       <br />
       Experiências digitais que conectam pessoas a conteúdos e boas histórias.
     </td>
     <td width="50%" valign="top">
       <img src="./assets/icon-code.svg" width="28" height="28" alt="" />
       <br />
-      **Tecnologia**
+      Tecnologia
       <br />
       Ideias transformadas em produtos, ferramentas e soluções digitais.
     </td>
@@ -66,14 +66,14 @@ Mais do que desenvolver soluções, buscamos criar produtos digitais com identid
     <td width="50%" valign="top">
       <img src="./assets/icon-creative.svg" width="28" height="28" alt="" />
       <br />
-      **Criatividade**
+      Criatividade
       <br />
       Identidade, originalidade e atenção aos detalhes em cada projeto.
     </td>
     <td width="50%" valign="top">
       <img src="./assets/icon-quality.svg" width="28" height="28" alt="" />
       <br />
-      **Qualidade**
+      Qualidade
       <br />
       Evolução contínua e compromisso com experiências cada vez melhores.
     </td>
