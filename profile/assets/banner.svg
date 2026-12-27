@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" fill="none">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#080D17"/>
+      <stop offset="0.62" stop-color="#0B1423"/>
+      <stop offset="1" stop-color="#0A1020"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#42C8FF"/>
+      <stop offset="1" stop-color="#246BFF"/>
+    </linearGradient>
+    <radialGradient id="light" cx="0" cy="0" r="1" gradientTransform="matrix(260 0 0 190 1010 120)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1D69D8" stop-opacity=".20"/>
+      <stop offset="1" stop-color="#1D69D8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#8FB9F8" fill-opacity=".13"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="300" rx="18" fill="url(#background)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#light)"/>
+  <path d="M0 0H1200V300H0Z" fill="url(#dots)" opacity=".36"/>
+  <path d="M1 18C1 8.611 8.611 1 18 1H1182C1191.39 1 1199 8.611 1199 18V282C1199 291.389 1191.39 299 1182 299H18C8.611 299 1 291.389 1 282V18Z" stroke="#8AA6CC" stroke-opacity=".16"/>
+
+  <rect x="76" y="70" width="3" height="160" rx="1.5" fill="url(#accent)"/>
+  <text x="108" y="105" fill="#8FA4C1" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="3.2">ENTRETENIMENTO DIGITAL  /  CRIATIVIDADE  /  TECNOLOGIA</text>
+  <text x="104" y="174" fill="#F4F7FC" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="57" font-weight="750" letter-spacing="1.1">DARENZINHO</text>
+  <text x="108" y="211" fill="#B0BED2" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="18" font-weight="400">Experiências digitais com identidade.</text>
+  <path d="M108 244H174" stroke="url(#accent)" stroke-width="3" stroke-linecap="round"/>
+
+  <g opacity=".82">
+    <circle cx="1000" cy="148" r="104" stroke="#4A83C8" stroke-opacity=".20"/>
+    <circle cx="1000" cy="148" r="78" stroke="#4A83C8" stroke-opacity=".24"/>
+    <circle cx="1000" cy="148" r="52" stroke="#4A83C8" stroke-opacity=".28"/>
+    <path d="M1000 44V252M896 148H1104" stroke="#4A83C8" stroke-opacity=".14"/>
+    <path d="M926 74L1074 222M1074 74L926 222" stroke="#4A83C8" stroke-opacity=".12"/>
+    <circle cx="1000" cy="148" r="5" fill="#49B8FF"/>
+    <circle cx="1000" cy="44" r="2.5" fill="#49B8FF"/>
+    <circle cx="1104" cy="148" r="2.5" fill="#49B8FF"/>
+  </g>
+  <text x="1122" y="260" text-anchor="end" fill="#71849F" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="600" letter-spacing="2.5">BRASIL</text>
+</svg>
