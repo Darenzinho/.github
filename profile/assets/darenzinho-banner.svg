@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#050916"/>
+      <stop offset=".55" stop-color="#09152C"/>
+      <stop offset="1" stop-color="#071020"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="70" y1="75" x2="245" y2="260" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#19D7FF"/>
+      <stop offset=".48" stop-color="#1677FF"/>
+      <stop offset="1" stop-color="#2639D9"/>
+    </linearGradient>
+    <linearGradient id="text" x1="300" y1="110" x2="790" y2="210" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#B9D7FF"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(310 0 0 210 1010 75)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#126BFF" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#126BFF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" stroke="#7DAEFF" stroke-opacity=".075"/>
+    </pattern>
+    <filter id="shadow" x="35" y="40" width="250" height="280" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="360" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="24" fill="url(#grid)"/>
+  <rect width="1200" height="360" rx="24" fill="url(#glow)"/>
+  <circle cx="1040" cy="90" r="170" stroke="#2584FF" stroke-opacity=".14"/>
+  <circle cx="1040" cy="90" r="125" stroke="#2584FF" stroke-opacity=".12"/>
+  <circle cx="1040" cy="90" r="80" stroke="#2584FF" stroke-opacity=".10"/>
+  <path d="M820 360 1130 50" stroke="#2D83FF" stroke-opacity=".10" stroke-width="1.5"/>
+  <path d="M910 360 1200 70" stroke="#2D83FF" stroke-opacity=".08" stroke-width="1.5"/>
+  <path d="M0 300C210 245 320 390 560 310" stroke="#147CFF" stroke-opacity=".10" stroke-width="2"/>
+  <rect x="67" y="73" width="184" height="214" rx="42" fill="#1677FF" opacity=".5" filter="url(#shadow)"/>
+  <rect x="67" y="73" width="184" height="214" rx="42" fill="#0A1730" stroke="#2A78E8" stroke-opacity=".42"/>
+  <path d="M111 117H163C202 117 224 139 224 180C224 221 202 243 163 243H111V117Z" fill="url(#blue)" fill-rule="evenodd" clip-rule="evenodd"/>
+  <path d="M144 151V209H162C181 209 192 199 192 180C192 161 181 151 162 151H144Z" fill="#09152B"/>
+  <path d="M109 117H128V243H109V117Z" fill="#20CFFF" opacity=".72"/>
+  <rect x="300" y="92" width="4" height="24" rx="2" fill="#1DCBFF"/>
+  <text x="322" y="111" fill="#74BFFF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="4">ENTRETENIMENTO • CRIATIVIDADE • TECNOLOGIA</text>
+  <text x="298" y="190" fill="url(#text)" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="66" font-weight="800" letter-spacing="1.5">DARENZINHO</text>
+  <text x="302" y="231" fill="#A9BAD4" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="21" font-weight="400">Tecnologia que conecta. Experiências que aproximam.</text>
+  <rect x="302" y="264" width="94" height="4" rx="2" fill="url(#blue)"/>
+  <rect x="405" y="264" width="34" height="4" rx="2" fill="#1D8BFF" opacity=".35"/>
+  <text x="1134" y="318" text-anchor="end" fill="#6884A8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" letter-spacing="2">BRASIL</text>
+</svg>
